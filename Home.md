@@ -14,7 +14,7 @@ Setting up ReadyNAS Environment:
 Development Specifications:
  * [ReadyNAS Applications Specification](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Applications-Specification)
  * [Packaging guideline](https://github.com/ReadyNAS/sdk/wiki/Packaging-guideline)
- * [Setting up private Debian repository for test](https://github.com/ReadyNAS/sdk/wiki/Setting-up-private-Debian-repository-fortest)
+ * [Setting up private Debian repository for test](https://github.com/ReadyNAS/sdk/wiki/Setting-up-private-Debian-repository-for-test)
 
 When you feel the your App is ready for public use:
  * [Submit](https://apps.readynas.com/pages/?page_id=37) your App to NETGEAR for conformance tests
