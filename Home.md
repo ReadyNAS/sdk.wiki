@@ -27,4 +27,4 @@ If you are developing a paid app, you must follow the terms and conditions of th
 <img style="float: left;" src="http://apps.readynas.com/pages/wp-content/uploads/2013/08/brief-flow1.svg" width="100%" height="350">
 
 ----------
-[ReadyNAS Developer FAQ]()
+[ReadyNAS Developer FAQ](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Developer-FAQ)
