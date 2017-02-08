@@ -7,14 +7,14 @@ To start ReadyNAS App development we recommend:
  * Clone or Download the [SDK](https://github.com/ReadyNAS/sdk)
 
 Setting up ReadyNAS Environment:
- * [Setup C/C++ compile environment (amd64)](#Setup C/C++ compile environment (amd64))
- * [Setup C/C++ compile environment for cross-compile (armel on amd64)](Setup C/C++ compile environment for cross-compile (armel on amd64))
- * [Setup package build environment](Setup package build environment)
- 
+ * [Setup C/C++ compile environment (amd64)](https://github.com/ReadyNAS/sdk/wiki/Setup-CnCpp-compile-environment-(amd64))
+ * [Setup C/C++ compile environment for cross-compile (armel on amd64)](https://github.com/ReadyNAS/sdk/wiki/Setup-CnCpp-compile-environment-for-cross-compile-(armel-on-amd64))
+ * [Setup package build environment](https://github.com/ReadyNAS/sdk/wiki/Setup-package-build-environment)
+
 Development Specifications:
- * [ReadyNAS Applications Specification](#ReadyNAS Applications Specification)
- * [Packaging guideline](Packaging guideline)
- * [Setting up private Debian repository for test](Setting up private Debian repository for test)
+ * [ReadyNAS Applications Specification](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Applications-Specification)
+ * [Packaging guideline](https://github.com/ReadyNAS/sdk/wiki/Packaging-guideline)
+ * [Setting up private Debian repository for test](https://github.com/ReadyNAS/sdk/wiki/Setting-up-private-Debian-repository-fortest)
 
 When you feel the your App is ready for public use:
  * [Submit](https://apps.readynas.com/pages/?page_id=37) your App to NETGEAR for conformance tests
