@@ -1,4 +1,3 @@
-## Setup C/C++ compile environment (amd64)
 Below is an example of how to setup a build environment using chroot under a 64-bit (amd64) Linux system.
 
 ###  Create chroot and setup schroot
