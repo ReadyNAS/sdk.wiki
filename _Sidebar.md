@@ -8,5 +8,11 @@
  * [Packaging guideline](https://github.com/ReadyNAS/sdk/wiki/Packaging-guideline)
  * [Setting up private Debian repository for test](https://github.com/ReadyNAS/sdk/wiki/Setting-up-private-Debian-repository-for-test)
 
+**VirtualBox Instructions:**
+ * [Setup (VM) ReadyNAS](https://github.com/ReadyNAS/sdk/wiki/Setup-ReadyNAS-OS-on-VirtualBox)
+ * [Developing Apps with VM](https://github.com/ReadyNAS/sdk/wiki/Developing-Apps-with-VM)
+
+
 **Developer FAQ:**
-* [ReadyNAS Developer FAQ](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Developer-FAQ)
+ * [ReadyNAS Developer FAQ](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Developer-FAQ)
+ * [List of App Ports](https://github.com/ReadyNAS/sdk/wiki/List-of-App-Ports)

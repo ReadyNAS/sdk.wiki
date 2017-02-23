@@ -314,3 +314,48 @@ This command shuts down and reboots the system.
 This command sends an event to `readynasd` for app installation complete. Default value of `success` and `reboot` is `0`. `0` is `false`. When `success=0`, then `reboot` flag is ignored. If `success=1` and `reboot=1`, then the appropriate message will display in a pop-up window.
 #### `event_push app readynasd '<delete-s resource-type="LocalApp" resource-id="LocalApp"><LocalApp appname="sample1" success="0" reboot="0"/></delete-s>' 0 0`
 This command sends an event to readynasd for app un-installation complete. Default value of `success` and `reboot` is `0`. `0` is `false`. When `success=0`, then `reboot` flag is ignored. If `success=1` and `reboot=1`, then the appropriate message will display in a pop-up window.
+
+## Debian (ReadyNAS) User Defined Feilds
+ReadyNAS OS 6.7.0 has added a newer feature to allow app developers to use existing third-party debian repositories within their app. This will help the developer provide the newer apps based on updates that may not exist in the Debian Jessie's repo and/or would require a more manual intervention.
+
+
+The new configuration allowed for the ReadyNAS App developers is located within the debian `control` file. At the end of the `control` file you are able to add the following user defined fields:
+```
+XB-Repo:
+XB-Repo-Key-Url:
+XB-Repo-Keyserver:
+XB-Repo-Key-ID:
+```
+
+
+* `XB-Repo` contains the string that you would have in your /etc/apt/source.d/x.list
+* `XB-Repo-Key-Url` contains a link to the gpg key file information.
+* `XB-Repo-Keyserver` is optional and it can contain the repo’s referenced key server.
+* `XB-Repo-Key-ID` contains the key id that would work with the key server.
+
+
+The ReadyNAS will look at these fields, apply the configuration settings, update the apt list, then run the updated apt ReadyNAS app installation.
+
+
+The following is an example o how a control file would look:
+```
+Source: nodejs-app
+Section: contrib
+Priority: extra
+Maintainer: Dev ReadyNAS <devreadynas@netgear.com>
+Build-Depends: debhelper (>= 8.0.0)
+Standards-Version: 3.9.8
+Homepage: https://nodejs.org/
+
+Package: nodejs-app
+Architecture: all
+Depends: ${shlibs:Depends}, ${misc:Depends}, readynasos (>= 6.7.0~T158), nodejs (>= 6.9.0)
+Conflicts: nodejs (>=7.0.0)
+Description: NodeJS App for ReadyNAS
+XB-Repo: deb https://deb.nodesource.com/node_6.x jessie main
+XB-Repo-Key-Url: https://deb.nodesource.com/gpgkey/nodesource.gpg.key
+```
+
+[NodeJS App Repo Example](https://github.com/ReadyNAS/Nodejs-App)
+
+**Note:** *To help ensure ReadyNAS root volumes are kept at a manageable capacity. We would urge developers to keep the app dependencies under 100MB. Depending on what the installed applications.*
