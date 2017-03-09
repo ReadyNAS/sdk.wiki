@@ -1,5 +1,5 @@
 ## Installing VirtualBox
-VirtualBox is cross platform and is available for multiple Operating Systems. ReadyNAS OS is 64-bit, and it requires the OS and CPU supports VT-x/AMD-v (and is enabled). You can get the [Download](https://www.virtualbox.org/wiki/Downloads) and install VirtualBox on your computer
+VirtualBox is cross platform and is available for multiple Operating Systems. ReadyNAS OS is 64-bit, and it requires the OS and CPU supports VT-x/AMD-v (and is enabled). You can get the [Download](https://www.virtualbox.org/wiki/Downloads) and install VirtualBox on your computer.
 
 
 
@@ -8,7 +8,7 @@ If you have an ARM-based ReadyNAS OS 6 storage system, but want to develop apps 
 
 1. Download the VMDK disk image ([ReadyNASOS-6.6.0-x86_64.vmdk](http://apps.readynas.com/download/ReadyNASOS-6.6.0-x86_64.vmdk))
 
-  For previous firmware versions please see [ReadyNAS OS VMDK Images](http://apps.readynas.com/pages/?page_id=453).
+  For previous firmware versions please see [ReadyNAS OS VMDK Images](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-OS-VMDK-Images).
 
 2. Click the **New** button on the VirtualBox console to launch the VirtualBox setup wizard.
 

@@ -12,13 +12,13 @@ $ sudo apt-get install schroot
 $ sudo bash -c 'cat > /etc/schroot/schroot.conf' << EOF
 [wheezy]
 aliases=R6,r6
-description=Wheezy 64bits for R6 developement 
+description=Wheezy 64bits for R6 developement
 type=directory
 directory=/chroot/wheezy
 users=r2d2
 root-users=r2d2
 EOF
-$ 
+$
 ```
 ### Setup NETGEARized repository
 Add a NETGEARized repository in `sources.list.d/readynas.list` within chroot. You need to adjust the version number (6.4.2 in below example) based on the currently implemented ReadyNAS OS version.
@@ -29,7 +29,7 @@ $ sudo bash -c "echo 'deb http://apt.readynas.com/packages/readynasos 6.4.2 upda
 Then, set preferences to pin the repository to the NETGEARized repository that you just created.
 
 ```
-$ sudo bash -c 'cat > /chroot/wheezy/etc/apt/preferences.d/readynasos' << EOF 
+$ sudo bash -c 'cat > /chroot/wheezy/etc/apt/preferences.d/readynasos' << EOF
 Package: *
 Pin: origin apt.readynas.com
 Pin-Priority: 900
@@ -50,8 +50,7 @@ If you need more packages, you must install them. For example, you might need ex
 
 ```
 $ schroot -c R6 sudo -- \
-  apt-get install libxml2-dev libsqlite3-dev pkg-config libsystemd-daemon-dev \
-  devscripts
+  apt-get install libxml2-dev libsqlite3-dev pkg-config libsystemd-daemon-dev devscripts
 ```
 ### Compile
 After you set up and install all necessary libraries and header files, you can compile in chroot environment.
