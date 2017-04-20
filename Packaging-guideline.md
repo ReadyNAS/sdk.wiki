@@ -182,8 +182,12 @@ This command returns all internal volumes with detailed information. For simple 
 #### `rn_nml -a share:/volname/sharename`
 Send `<add>` with `resource-type="Share_Collection"`. This command adds one share whose name is `sharename` under the volume named `volname`. Allows CIFS and AFP access. Access using the other protocols will be disabled. As a special case, if `volname` is `*`, then a share is created on the volume selected by `readynasd`.
 
-#### `rn_nml -a share:/volname/sharename:opts`
-#### `rn_nml -a share:/volname/sharename`
+```
+rn_nml -a share:/volname/sharename:opts
+```
+```
+rn_nml -a share:/volname/sharename
+```
 Same as above, except this command can specify which protocol is enabled by comma separated form. Valid protocols are `cifs`, `afp`, `nfs` and `ftp`. You can use `*` as `volname`.
 
 ```
@@ -192,8 +196,14 @@ Same as above, except this command can specify which protocol is enabled by comm
 # rn_nml -a share:/data/MyShare:ftp,nfs   ... create share with ftp and nfs enabled     
 # rn_nml -a 'share:/*/MyShare'            ... create share with cifs and afp enabled on default volume     
 ```
-#### `rn_nml -s share:/volname/sharename:opts`
-#### `rn_nml -s share:/volname/sharename`
+
+#### `rn_nml -a share:/volname/sharename`
+```
+rn_nml -s share:/volname/sharename:opts
+```
+```
+rn_nml -s share:/volname/sharename
+```
 Similar to 'rn_nml -a', but this command sets options for an existing share.
 
 ```
@@ -204,7 +214,7 @@ Similar to 'rn_nml -a', but this command sets options for an existing share.
 ```
 Protocol specific options can be included. Currently default access and host-based ACL can be set.
 
-`# rn_nml -s share:/data/MyShare:protocol{protocolopts})}`
+`# rn_nml -s share:/data/MyShare:protocol{protocolopts}`
 
 The `protocolopts` is form `paramname=(paramvalue)`.
 
@@ -253,13 +263,14 @@ root@nas-26-D7-10:~# rn_nml -g shares
   <Share id="data/Videos" resource-id="data/Videos" resource-type="SimpleShare" share-name="Videos"/>
 </Share_Collection>
 ```
-#### `rn_nml -d shareUsedBy:/volname/sharename=appname`
+`rn_nml -d shareUsedBy:/volname/sharename=appname`
 This command unmarks a share that is used by `appname`.
 
 `# rn_nml -a shareUsedBy:/data/MyShare=myapp`
 #### `rn_nml -a user:username:primarygroup`
-#### `rn_nml -a user:username:primarygroup:b64pass`
-#### `rn_nml -a user:username:primarygroup:b64pass:uid`
+`rn_nml -a user:username:primarygroup:b64pass`
+
+`rn_nml -a user:username:primarygroup:b64pass:uid`
 This command adds a new user. `b64pass` is base64 encoded plain password. Two examples are shown below. The first example creates user account `r2d2` whose primary group is `jedi`, password is `StarWars`, and uid is `1962`. The second example does not specify uid.
 
 ```
@@ -271,7 +282,7 @@ This command lists all users in NML.
 
 `# rn_nml -g users`
 #### `rn_nml -s user:uid:b64pass`
-#### `rn_nml -s user:uid:b64pass:primarygroup`
+`rn_nml -s user:uid:b64pass:primarygroup`
 This command changes user password and primary group.
 
 ```
@@ -283,7 +294,7 @@ This command deletes the user identified by `uid`.
 
 `# rn_nml -d user:1962`
 #### `rn_nml -a group:groupname`
-#### `rn_nml -a group:groupname:gid`
+`rn_nml -a group:groupname:gid`
 This command adds a new group. Two examples are shown below. The first example creates the group account `jedi` whose gid is `2013`. The second example does not specify gid.
 
 ```

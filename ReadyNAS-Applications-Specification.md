@@ -37,7 +37,7 @@ The application, at a minimum, should have the following basic folder structure.
 
 ![Figure 1](https://apps.readynas.com/pages/wp-content/uploads/2016/02/Screen-Shot-2016-02-09-at-12.57.59.png "Figure 1")
 
-####config.xml file:
+#### config.xml file:
 ```
 <Application resource-id="[AppName]">
 	<Category>APP_CAT_NETWORK_MANAGE</Category>
@@ -62,19 +62,19 @@ The application, at a minimum, should have the following basic folder structure.
 </Application>
 ```
 
-####Definitions:
-#####`[AppName]`
+#### Definitions:
+##### `[AppName]`
 `[AppName]` must begin with letter in either lowercase or uppercase. `[AppName]` can contain numbers or minus `-`. The length of `[AppName]` must be greater than 5 and less than 25 characters.
 
 `[AppName]` is used to create a directory under `/apps/`. It is also used for the logo path, such as `/apps/[AppName]/logo.png`.
 
 Rule: [AppName] is [a-zA-Z][-a-zA-Z]{4,24}
 
-#####`<Version>`
+##### `<Version>`
 The version must match with the Debian package version. You should follow [Debian policy](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version).
 If you want to show version of dependencies, you can do so within your own config page (configured with the `<ConfigURL>` tag).
 
-#####`<MinFirmwareVer>`
+##### `<MinFirmwareVer>`
 Specify the minimum firmware version that can run this application. For example, if you specify 6.0.5-T1271, then 6.0.5-T1234, 6.0.5-T1235, 6.0.6, 6.0.6-Txxxx, etc... can be used. Please note that 6.0.5 is newer than 6.0.5-Txxx.
 
 **It is also required to specify dependencies in Debian control file. The package name is `readynasos` and version number is `6.0.5~T1271` (Per Debian standard, all in lower case). Firmware versions prior to `6.0.5-T1271` do not have a `readynasos` Debian package installed.**
@@ -84,7 +84,7 @@ For example, you can specify:
 Depends: readynasos (>=6.0.5~T1271), php5-sqlite (>= 5.4.4-10)
 ```
 
-#####`<Category>`
+##### `<Category>`
 A unique classification of your application. Required. Must match one of the categories below:
 
 * `APP_CAT_SECURITY_HOME`
@@ -114,26 +114,26 @@ A unique classification of your application. Required. Must match one of the cat
 * `APP_CAT_HEALTH`
     * Health: Health management solutions
 
-#####`<release-note>`
+##### `<release-note>`
 Optional. The release notes for the current version.
 
-#####`<ReservePort>`
+##### `<ReservePort>`
 Optional. Can specify multiple times. If app specifies a port number to be reserved for the app, NETGEAR will check conflicts with other apps and notify the developer if the desired port is available for use.
 Ports `1024`-`9999` can be used for `<ReservePort>`. Ports at or above 10000 can be used as a dynamically assigned port.
 
-#####`<gadgetUrl>`
+##### `<gadgetUrl>`
 Optional. A URI to an external remote Smart Network Gadget UI application, or the entry point to the remote ui/gadget application. Can be ignored if remote ui/gadget entry point is index.html/index.html.
 
-#####`<appUrl>`
+##### `<appUrl>`
 Optional. A URI to an external remote Smart Network Canvas (Full screen) UI application, or the entry point to the remote ui/application. Can be ignored if remote ui/app entry point is `index.htm` or `index.html`. If not specified, the corresponding UI components will be disabled or hidden.
 
-#####`<Name>`
+##### `<Name>`
 This name is used in the NAS web interface. Any character can be used except `&`, `<`, `>`, `\`, or `"`. The length must be less than 48 characters (not 48 bytes). You can use unicode characters. NETGEAR may reject your app if an identical `<Name>` is already used.
 
-#####`<Author>`
+##### `<Author>`
 Here is where you put your name or the name of your company.
 
-#####`<UnSupportedSystype>`
+##### `<UnSupportedSystype>`
 Comma separated SYSTYPE.  The app will not be available for download from **Available Apps** in the NAS web interface for these models.
 Current SYSTYPES as below.
 
@@ -156,24 +156,24 @@ Current SYSTYPES as below.
 | VIRTBOX | Oracle VM VirtualBox machine | amd64 |
 | VMWARE  | VMware machine               | amd64 |
 
-#####`<LaunchURL>`
+##### `<LaunchURL>`
 If a URL is specified in this tag, the **Launch** button in the UI is enabled (the button is disabled otherwise). Clicking on the **Launch** button opens the URL in a new browser window. If specified as `<LaunchURL/>`, then the corresponding UI components will be disabled or hidden.
 
-#####`<ConfigURL>`
+##### `<ConfigURL>`
 If a URL is specified in this tag, the **Config** button in the UI is enabled.
 
-#####`<InfoURL lang="language-code">`
+##### `<InfoURL lang="language-code">`
 If a URL is specified in this tag, the information link shown in the web interface. For language selection, please refer <Description> tag.
 
-#####`<DebianPackage>`
+##### `<DebianPackage>`
 This is used to run install/uninstall/update.
 
-#####`<ServiceName>`
+##### `<ServiceName>`
 This is what the system uses to start/stop all your services. An example command would be `systemctl start [AppName].service`.
 If no service is required for this app (for example, if your app is an encyclopedia and consists of static pages only), then specify as `<ServiceName/>`. If no service is associated with the app, the ON/OFF switch in the web interface is disabled.
 We recommend the service to be a `Type=notify`.  We recommend that you use the `systemd-notify` command or `sd_notify()` library call to notify when initialization is complete. The web interface will block operation until `READY=1`. Please refer to `sample1` which uses the `sd_notify()` library call. When using the `systemd-notify` command, make sure that you set `NotifyAccess=all` in the unit definition file. Please consult the `systemd` man pages for further details.
 
-#####`<Description lang="language-code">`
+##### `<Description lang="language-code">`
 This tag can define description of the application. The web interface may the limit number of lines depending on rendering scheme, so please keep this within a reasonable length. The following table shows the supported languages and language-codes:
 
 | language-code | Language Name    |                       |
@@ -194,7 +194,7 @@ This tag can define description of the application. The web interface may the li
 | ko            | 한국어           | Korean                |
 | zh-tw         | 中文 (繁體)      | Chinese (Traditional) |
 
-###API to `readynasd`:
+### API to `readynasd`:
 `readynasd` is the daemon process which is responsible for changing system configurations and settings. Our main web interface talks with `readynasd`. We have opened some of this functionality to application developers. Currently the API is command line based, so if you want to call from your program, use `system()` or similar. Please check `README.md`, which is included in SDK for details and updated information.
 
 * Call to start/stop the service
@@ -207,17 +207,17 @@ This tag can define description of the application. The web interface may the li
 * Get share collection
   `# /usr/bin/rn_nml –g shares`
 
-###Installing your Apps for Test
+### Installing your Apps for Test
 You can install your Debian package via the web interface. Under the **Apps** tab, there is an **Upload** button.
 ![Upload App](https://apps.readynas.com/pages/wp-content/uploads/2016/02/Screen-Shot-2016-02-09-at-13.15.34.png)
 
-###Application Actions:
+### Application Actions:
 * Start/Stop button: We will handle this
 * Launch button: This will launch the URL defined in `<LaunchURL>` in a separate browser window.
 * Remove button: This will initiate the uninstallation process.
 * Update button: This button appears only if an update is available.
 
-###Examples:
+### Examples:
 * https.conf sample: (Access URL: `https://[NAS]/apps/[AppName]/index.html`)
 
   ```

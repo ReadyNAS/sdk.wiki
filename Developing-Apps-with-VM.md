@@ -1,4 +1,4 @@
-It’s easy to set up a development environment in a virtual machine with  *virtual disk image (VDI) for VirtualBox*, which is based on LUbuntu 13.04.
+It’s easy to set up a development environment in a virtual machine with  [virtual disk image (VDI) for VirtualBox](http://apps.readynas.com/download/RN-APP-DEV-VDI.zip), which is based on LUbuntu 13.04.
 
 ReadyNAS OS 6 and LUbuntu do not necessarily use the identical libraries, NETGEAR created a change root environment within LUbuntu that contains the same libraries as ReadyNAS OS 6 firmware. Use the change root environment to compile your apps.Because they are installed outside of the change root environment, you can install any tools, including X-Windows based applications, such as Emacs, Eclipse, and so on, without affecting build environment.
 <img style="float: left;" src="http://apps.readynas.com/pages/wp-content/uploads/2013/09/VM-Struct.svg" width="100%" height="350">
@@ -8,7 +8,7 @@ ReadyNAS OS 6 and LUbuntu do not necessarily use the identical libraries, NETGEA
 
 1. Download and extract VDI image.
 
-  The VDI image is available from *virtual disk image (VDI) for VirtualBox*. The file is about 800MB. The unzipped file is called `RN-APP-DEV.vdi`.
+  The VDI image is available from [virtual disk image (VDI) for VirtualBox](http://apps.readynas.com/download/RN-APP-DEV-VDI.zip). The file is about 800MB. The unzipped file is called `RN-APP-DEV.vdi`.
 
 2. Create a VM.
 
