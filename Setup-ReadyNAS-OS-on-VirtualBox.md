@@ -18,7 +18,7 @@ If you have an ARM-based ReadyNAS OS 6 storage system, but want to develop apps 
   You must select a 64-bit version. If you are using VirtualBox on Windows and only have listings for 32-bit you may have Hyper-V installed.  VirtualBox does not support running 64-bit guests while Hyper-V is enabled.
   Alternatively you may not have virtualization enabled in your BIOS settings.
 
-  ![2015-07-23 13_04_37-Create Virtual Machine](http://apps.readynas.com/pages/wp-content/uploads/2013/09/2015-07-23-13_04_37-Create-Virtual-Machine.png)
+![2015-07-23 13_04_37-Create Virtual Machine](http://apps.readynas.com/pages/wp-content/uploads/2013/09/2015-07-23-13_04_37-Create-Virtual-Machine.png)
 
 4. Set memory to a minimum of 512MB.
 
