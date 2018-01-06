@@ -4,7 +4,7 @@ By adding the `dev` component, you can get the latest cross-compiler package fro
 
 ```
 $ sudo sed -i '/^.*package\s/readynasos/ s/$/ dev/' /chroot/wheezy/etc/apt/sources.list.d/readynas.list
-$ schroot -c R6 sudo -- apt-get update
+$ schroot -c R6 sudo -- apt update
 ```
 ### Install key
 You must install the NETGEAR key before you can install the cross-compiler.
@@ -14,7 +14,7 @@ $ wget http://apt.readynas.com/packages/pub.gpg -O- | schroot -c R6 sudo -- apt-
 ```
 ### Install cross-compiler
 ```
-$ schroot -c R6 sudo -- apt-get install \
+$ schroot -c R6 sudo -- apt install \
   gcc-4.7-arm-linux-gnueabi g++-4.7-arm-linux-gnueabi libtool-arm-linux-gnueabi xapt
 ```
 ### Generate cross-compiled packages

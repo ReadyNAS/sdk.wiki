@@ -1,12 +1,12 @@
 This topic is beyond the scope of this document. We cover it briefly, for your convenience. Please utilize Google or your favorite search engine to find more detailed information.
 #### Pre-requisition
-Install the `apt-utils` package using the command `apt-get install apt-utils`.
+Install the `apt-utils` package using the command `apt install apt-utils`.
 #### Build Packages file and compress
 Now you can use the `apt-ftparchive` command.
 
 ```
-root@Hagi-RN314:~# apt-get update
-root@Hagi-RN314:~# apt-get install apt-utils
+root@Hagi-RN314:~# apt update
+root@Hagi-RN314:~# apt install apt-utils
 root@Hagi-RN314:~# mkdir -p dists/6.0.2/apps/pool
 root@Hagi-RN314:~# mkdir -p dists/6.0.2/apps/binary-amd64
 root@Hagi-RN314:~# mkdir -p dists/6.0.2/apps/binary-armel
@@ -29,4 +29,4 @@ deb http://mirrors.kernel.org/debian wheezy main
 root@Hagi-RN314:~#
 ```
 #### Install from your local private repository
-You can simply use `apt-get update`, `apt-get install sample2`, etc.
+You can simply use `apt update`, `apt install sample2`, etc.
