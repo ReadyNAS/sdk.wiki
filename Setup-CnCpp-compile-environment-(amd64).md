@@ -4,17 +4,17 @@ Below is an example of how to setup a build environment using chroot under a 64-
 Get minimum root image using `debootstrap` command. If you don't have `debootstrap` command, please install it first.
 
 ```
-$ sudo mkdir -p /chroot/wheezy
-$ sudo debootstrap --arch amd64 wheezy /chroot/wheezy http://ftp.us.debian.org/debian
 $ sudo apt update
 $ sudo apt install debootstrap
+$ sudo mkdir -p /chroot/jessie
+$ sudo debootstrap --arch amd64 jessie /chroot/jessie http://ftp.us.debian.org/debian
 $ sudo apt install schroot
 $ sudo bash -c 'cat > /etc/schroot/schroot.conf' << EOF
-[wheezy]
+[jessie]
 aliases=R6,r6
-description=Wheezy 64bits for R6 developement
+description=jessie 64bits for R6 developement
 type=directory
-directory=/chroot/wheezy
+directory=/chroot/jessie
 users=r2d2
 root-users=r2d2
 EOF
@@ -24,12 +24,12 @@ $
 Add a NETGEARized repository in `sources.list.d/readynas.list` within chroot. You need to adjust the version number (6.4.2 in below example) based on the currently implemented ReadyNAS OS version.
 
 ```
-$ sudo bash -c "echo 'deb http://apt.readynas.com/packages/readynasos 6.4.2 updates main' > /chroot/wheezy/etc/apt/sources.list.d/readynas.list"
+$ sudo bash -c "echo 'deb http://apt.readynas.com/packages/readynasos 6.4.2 updates main' > /chroot/jessie/etc/apt/sources.list.d/readynas.list"
 ```
 Then, set preferences to pin the repository to the NETGEARized repository that you just created.
 
 ```
-$ sudo bash -c 'cat > /chroot/wheezy/etc/apt/preferences.d/readynasos' << EOF
+$ sudo bash -c 'cat > /chroot/jessie/etc/apt/preferences.d/readynasos' << EOF
 Package: *
 Pin: origin apt.readynas.com
 Pin-Priority: 900

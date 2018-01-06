@@ -3,7 +3,7 @@ Before you can setup C/C++ compile environment for cross-compile, you must compl
 By adding the `dev` component, you can get the latest cross-compiler package from our ReadyNAS repository. You need to adjust version number (6.0.2 in below example) based on the currently implemented ReadyNAS OS version. Don't forget to update.
 
 ```
-$ sudo sed -i '/^.*package\s/readynasos/ s/$/ dev/' /chroot/wheezy/etc/apt/sources.list.d/readynas.list
+$ sudo sed -i '/^.*package\s/readynasos/ s/$/ dev/' /chroot/jessie/etc/apt/sources.list.d/readynas.list
 $ schroot -c R6 sudo -- apt update
 ```
 ### Install key

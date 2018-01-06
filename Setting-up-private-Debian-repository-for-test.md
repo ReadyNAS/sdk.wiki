@@ -24,7 +24,7 @@ root@Hagi-RN314:~# cat /etc/apt/sources.list
 #deb http://apt.readynas.com/packages/readynasos 6.0.2 updates apps # main
 deb file:///root 6.0.2 apps
 
-deb http://mirrors.kernel.org/debian wheezy main
+deb http://mirrors.kernel.org/debian jessie main
 
 root@Hagi-RN314:~#
 ```
