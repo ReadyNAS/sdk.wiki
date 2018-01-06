@@ -1,6 +1,4 @@
-# ReadyNAS SDK Wiki
-
-![ReadyNAS SDK Logo](https://apps.readynas.com/pages/wp-content/uploads/2017/02/readynas-sdk-banner-1024x338.jpg "ReadyNAS SDK Logo")
+![ReadyNAS SDK Logo](https://apps.readynas.com/pages/wp-content/uploads/2018/01/ReadyNAS_SDK_banner_960x100.png "ReadyNAS SDK Logo")
 
 To start ReadyNAS App development we recommend:
  * [Register](http://apps.readynas.com/pages/?page_id=299) on the Developer's site and agree the NETGEAR's Developer [License Agreement](https://github.com/ReadyNAS/sdk/blob/master/LICENSE.md)
