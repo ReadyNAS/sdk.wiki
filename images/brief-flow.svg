@@ -1,109 +1,113 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
-<svg width="23cm" height="22cm" viewBox="57 29 453 433" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="28cm" height="26cm" viewBox="19 39 541 519" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <g>
-    <path style="fill: #ffffff" d="M 103.25 31 L 217.75,31 C 233.559,31 246.375,38.3873 246.375,47.5 C 246.375,56.6127 233.559,64 217.75,64 L 103.25,64 C 87.4408,64 74.625,56.6127 74.625,47.5 C 74.625,38.3873 87.4408,31 103.25,31z"/>
-    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 103.25 31 L 217.75,31 C 233.559,31 246.375,38.3873 246.375,47.5 C 246.375,56.6127 233.559,64 217.75,64 L 103.25,64 C 87.4408,64 74.625,56.6127 74.625,47.5 C 74.625,38.3873 87.4408,31 103.25,31"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="160.5" y="51.5">
-      <tspan x="160.5" y="51.5">Register Account</tspan>
+    <path style="fill: #ffffff" d="M 63.3333 40 L 236.667,40 C 260.599,40 280,48.9543 280,60 C 280,71.0457 260.599,80 236.667,80 L 63.3333,80 C 39.401,80 20,71.0457 20,60 C 20,48.9543 39.401,40 63.3333,40z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 63.3333 40 L 236.667,40 C 260.599,40 280,48.9543 280,60 C 280,71.0457 260.599,80 236.667,80 L 63.3333,80 C 39.401,80 20,71.0457 20,60 C 20,48.9543 39.401,40 63.3333,40"/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="65.08">
+      <tspan x="150" y="65.08">Request developer account</tspan>
     </text>
   </g>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="160.5" y1="64" x2="160.865" y2="90.2649"/>
-    <polygon style="fill: #000000" points="160.969,97.7641 155.831,87.8345 160.865,90.2649 165.83,87.6957 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="160.969,97.7641 155.831,87.8345 160.865,90.2649 165.83,87.6957 "/>
-  </g>
-  <g>
-    <rect style="fill: #ffffff" x="73" y="99" width="171" height="40"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="73" y="99" width="171" height="40"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="90.1" y1="99" x2="90.1" y2="139"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="226.9" y1="99" x2="226.9" y2="139"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="158.5" y="123">
-      <tspan x="158.5" y="123">Netger Approve</tspan>
+    <path style="fill: #ffffff" d="M 63.3333 120 L 236.667,120 C 260.599,120 280,128.954 280,140 C 280,151.046 260.599,160 236.667,160 L 63.3333,160 C 39.401,160 20,151.046 20,140 C 20,128.954 39.401,120 63.3333,120z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 63.3333 120 L 236.667,120 C 260.599,120 280,128.954 280,140 C 280,151.046 260.599,160 236.667,160 L 63.3333,160 C 39.401,160 20,151.046 20,140 C 20,128.954 39.401,120 63.3333,120"/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="145.08">
+      <tspan x="150" y="145.08">Submit app</tspan>
     </text>
   </g>
   <g>
-    <path style="fill: #ffffff" d="M 91.75 168 L 224.25,168 C 242.544,168 257.375,174.94 257.375,183.5 C 257.375,192.06 242.544,199 224.25,199 L 91.75,199 C 73.4556,199 58.625,192.06 58.625,183.5 C 58.625,174.94 73.4556,168 91.75,168z"/>
-    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 91.75 168 L 224.25,168 C 242.544,168 257.375,174.94 257.375,183.5 C 257.375,192.06 242.544,199 224.25,199 L 91.75,199 C 73.4556,199 58.625,192.06 58.625,183.5 C 58.625,174.94 73.4556,168 91.75,168"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="158" y="187.5">
-      <tspan x="158" y="187.5">Submit App on Web</tspan>
+    <polygon style="fill: #ffffff" points="150,199.112 280,239.556 150,280 20,239.556 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="150,199.112 280,239.556 150,280 20,239.556 "/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="236.173">
+      <tspan x="150" y="236.173">Automated</tspan>
+      <tspan x="150" y="253.106">SDK check</tspan>
     </text>
   </g>
   <g>
-    <polygon style="fill: #ffffff" points="159.542,221.934 239.292,259.17 159.542,296.406 79.7928,259.17 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="159.542,221.934 239.292,259.17 159.542,296.406 79.7928,259.17 "/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="159.542" y="255.07">
-      <tspan x="159.542" y="255.07">Sanity</tspan>
-      <tspan x="159.542" y="271.07">Chek</tspan>
+    <rect style="fill: #ffffff" x="20" y="320" width="260" height="40"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="20" y="320" width="260" height="40"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="46" y1="320" x2="46" y2="360"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="254" y1="320" x2="254" y2="360"/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="345.08">
+      <tspan x="150" y="345.08">NETGEAR runs conformance tests</tspan>
     </text>
   </g>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="239.292" y1="259.17" x2="353.264" y2="258.092"/>
-    <polygon style="fill: #000000" points="360.764,258.021 350.812,263.115 353.264,258.092 350.717,253.116 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="360.764,258.021 350.812,263.115 353.264,258.092 350.717,253.116 "/>
+    <polygon style="fill: #ffffff" points="150,400 280,440 150,480 20,440 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="150,400 280,440 150,480 20,440 "/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="445.083">
+      <tspan x="150" y="445.083">Review test result</tspan>
+    </text>
   </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="253" y="258">
-    <tspan x="253" y="258">Reject</tspan>
+  <g>
+    <rect style="fill: #ffffff" x="360" y="220" width="200" height="40"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="360" y="220" width="200" height="40"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="380" y1="220" x2="380" y2="260"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="540" y1="220" x2="540" y2="260"/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="460" y="245.08">
+      <tspan x="460" y="245.08">Developer refines app</tspan>
+    </text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="20" y="519.533" width="260" height="37.9333"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="20" y="519.533" width="260" height="37.9333"/>
+    <text font-size="13.5467" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="543.583">
+      <tspan x="150" y="543.583">NETGEAR makes app available</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="150" y1="80" x2="150" y2="109.5"/>
+    <polygon style="fill: #000000" points="145,109.5 150,119.5 155,109.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="145,109.5 150,119.5 155,109.5 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="150" y1="160" x2="150" y2="188.612"/>
+    <polygon style="fill: #000000" points="145,188.612 150,198.612 155,188.612 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="145,188.612 150,198.612 155,188.612 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="150" y1="280" x2="150" y2="309.5"/>
+    <polygon style="fill: #000000" points="145,309.5 150,319.5 155,309.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="145,309.5 150,319.5 155,309.5 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="150" y1="360.449" x2="150" y2="389.5"/>
+    <polygon style="fill: #000000" points="145,389.5 150,399.5 155,389.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="145,389.5 150,399.5 155,389.5 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="150" y1="480" x2="150" y2="509.033"/>
+    <polygon style="fill: #000000" points="145,509.033 150,519.033 155,509.033 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="145,509.033 150,519.033 155,509.033 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="280,440 280,440 460,440 460,270.5 "/>
+    <polygon style="fill: #000000" points="465,270.5 460,260.5 455,270.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="465,270.5 460,260.5 455,270.5 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="280" y1="239.556" x2="349.5" y2="239.942"/>
+    <polygon style="fill: #000000" points="349.472,244.942 359.5,239.997 349.528,234.942 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="349.472,244.942 359.5,239.997 349.528,234.942 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="460,220 460,140 290.5,140 "/>
+    <polygon style="fill: #000000" points="290.5,135 280.5,140 290.5,145 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" points="290.5,135 280.5,140 290.5,145 "/>
+  </g>
+  <text font-size="13.5467" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="300" y="240">
+    <tspan x="300" y="240">Reject</tspan>
   </text>
-  <g>
-    <rect style="fill: #ffffff" x="367" y="234" width="142" height="53"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="367" y="234" width="142" height="53"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="381.2" y1="234" x2="381.2" y2="287"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="494.8" y1="234" x2="494.8" y2="287"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="438" y="256.5">
-      <tspan x="438" y="256.5">Developer</tspan>
-      <tspan x="438" y="272.5">Improve APp</tspan>
-    </text>
-  </g>
-  <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="438,234 438,183.5 267.111,183.5 "/>
-    <polygon style="fill: #000000" points="259.611,183.5 269.611,178.5 267.111,183.5 269.611,188.5 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="259.611,183.5 269.611,178.5 267.111,183.5 269.611,188.5 "/>
-  </g>
-  <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="158.5" y1="139" x2="158.294" y2="157.338"/>
-    <polygon style="fill: #000000" points="158.21,164.837 153.322,154.782 158.294,157.338 163.322,154.894 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="158.21,164.837 153.322,154.782 158.294,157.338 163.322,154.894 "/>
-  </g>
-  <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="158" y1="199" x2="158.889" y2="212.22"/>
-    <polygon style="fill: #000000" points="159.392,219.703 153.732,210.061 158.889,212.22 163.71,209.39 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="159.392,219.703 153.732,210.061 158.889,212.22 163.71,209.39 "/>
-  </g>
-  <g>
-    <rect style="fill: #ffffff" x="74" y="318" width="168" height="50"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="74" y="318" width="168" height="50"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="90.8" y1="318" x2="90.8" y2="368"/>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="225.2" y1="318" x2="225.2" y2="368"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="158" y="339">
-      <tspan x="158" y="339">Netgear</tspan>
-      <tspan x="158" y="355">QA Process</tspan>
-    </text>
-  </g>
-  <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="159.542" y1="296.406" x2="158.694" y2="308.289"/>
-    <polygon style="fill: #000000" points="158.159,315.77 153.884,305.439 158.694,308.289 163.859,306.151 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="158.159,315.77 153.884,305.439 158.694,308.289 163.859,306.151 "/>
-  </g>
-  <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="242,343 438,343 438,296.736 "/>
-    <polygon style="fill: #000000" points="438,289.236 443,299.236 438,296.736 433,299.236 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="438,289.236 443,299.236 438,296.736 433,299.236 "/>
-  </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="260" y="343">
-    <tspan x="260" y="343">Reject</tspan>
+  <text font-size="13.5467" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="300">
+    <tspan x="150" y="300">Pass</tspan>
   </text>
-  <g>
-    <path style="fill: #ffffff" d="M 105.275 408 L 216.725,408 C 232.113,408 244.588,420.088 244.588,435 C 244.588,449.912 232.113,462 216.725,462 L 105.275,462 C 89.887,462 77.4125,449.912 77.4125,435 C 77.4125,420.088 89.887,408 105.275,408z"/>
-    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 105.275 408 L 216.725,408 C 232.113,408 244.588,420.088 244.588,435 C 244.588,449.912 232.113,462 216.725,462 L 105.275,462 C 89.887,462 77.4125,449.912 77.4125,435 C 77.4125,420.088 89.887,408 105.275,408"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="161" y="431">
-      <tspan x="161" y="431">Congratulation!!</tspan>
-      <tspan x="161" y="447">Approved!!</tspan>
-    </text>
-  </g>
-  <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="156" y1="371" x2="157.445" y2="396.28"/>
-    <polygon style="fill: #000000" points="157.872,403.768 152.31,394.069 157.445,396.28 162.294,393.499 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="157.872,403.768 152.31,394.069 157.445,396.28 162.294,393.499 "/>
-  </g>
+  <text font-size="13.5467" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="150" y="499.767">
+    <tspan x="150" y="499.767">Pass</tspan>
+  </text>
+  <text font-size="13.5467" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="300" y="440">
+    <tspan x="300" y="440">Reject</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="20" y="240">
+    <tspan x="20" y="240"/>
+  </text>
 </svg>
