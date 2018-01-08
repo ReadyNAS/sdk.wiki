@@ -22,7 +22,7 @@ Once your app passes the SDK and conformance tests, NETGEAR makes the app availa
 If you are developing a paid app, you must follow the terms and conditions of the ReadyNAS Application Consulting Agreement. NETGEAR does not post paid apps on this website or on the `Available Apps` tab of ReadyNAS storage systems. You are able to distribute paid apps yourself through other distribution channels.
 
 **ReadyNAS App developer's submission process:**
-![Developer Workflow](images/brief-flow.svg "Developer Workflow")
+![Developer Workflow](images/brief-flow.png "Developer Workflow")
 
 ----------
 [ReadyNAS Developer FAQ](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Developer-FAQ)
