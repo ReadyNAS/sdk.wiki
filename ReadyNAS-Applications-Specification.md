@@ -35,7 +35,7 @@ The application, at a minimum, should have the following basic folder structure.
 
 ### Application Requirements:
 
-![Figure 1](https://apps.readynas.com/pages/wp-content/uploads/2016/02/Screen-Shot-2016-02-09-at-12.57.59.png "Figure 1")
+![Figure 1](images/apps/Screen-Shot-2016-02-09-at-12.57.59.png "Figure 1")
 
 #### config.xml file:
 ```
@@ -209,7 +209,7 @@ This tag can define description of the application. The web interface may the li
 
 ### Installing your Apps for Test
 You can install your Debian package via the web interface. Under the **Apps** tab, there is an **Upload** button.
-![Upload App](https://apps.readynas.com/pages/wp-content/uploads/2016/02/Screen-Shot-2016-02-09-at-13.15.34.png)
+![Upload App](images/apps/Screen-Shot-2016-02-09-at-13.15.34.png)
 
 ### Application Actions:
 * Start/Stop button: We will handle this

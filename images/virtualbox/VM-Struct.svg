@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="21cm" height="17cm" viewBox="158 59 402 336" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #e6e6fa" x="159" y="60" width="400" height="334"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="159" y="60" width="400" height="334"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="393" y="230.5">
+    <tspan x="393" y="230.5"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="393" y="230.5">
+    <tspan x="393" y="230.5"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="393" y="230.5">
+    <tspan x="393" y="230.5"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="274" y="382">
+    <tspan x="274" y="382">Host OS (Windows, Mac OS, Linux)</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="203" y="91" width="305" height="253"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="203" y="91" width="305" height="253"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="296" y="333">
+    <tspan x="296" y="333">Guest OS (LUbuntu)</tspan>
+  </text>
+  <g>
+    <rect style="fill: #f6edef" x="226" y="116" width="254" height="115"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke-dasharray: 4; stroke: #000000" x="226" y="116" width="254" height="115"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="254.5" y="206">
+    <tspan x="254.5" y="206">chroot (/chroot/wheezy)</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="269" y="160">
+    <tspan x="269" y="160">- Build Tools</tspan>
+    <tspan x="269" y="176">- Cross Build Tools</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="233" y="263">
+    <tspan x="233" y="263">- X-Windows</tspan>
+    <tspan x="233" y="279">- Rich Featured Editor/IDE (Emacs/Eclipse)</tspan>
+    <tspan x="233" y="295">- Browser, or other tools</tspan>
+  </text>
+</svg>
