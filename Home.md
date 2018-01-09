@@ -1,7 +1,7 @@
 ![ReadyNAS SDK Logo](images/ReadyNAS_SDK_banner_960x100.png "ReadyNAS SDK Logo")
 
 To start ReadyNAS App development we recommend:
- * [Register](http://apps.readynas.com/pages/?page_id=299) on the Developer's site and agree the NETGEAR's Developer [License Agreement](https://github.com/ReadyNAS/sdk/blob/master/LICENSE.md)
+ * [Register](https://apps.readynas.com/pages/?page_id=299) on the Developer's site and agree the NETGEAR's Developer [License Agreement](https://github.com/ReadyNAS/sdk/blob/master/LICENSE.md)
  * Clone or Download the [SDK](https://github.com/ReadyNAS/sdk)
 
 Setting up ReadyNAS Environment:

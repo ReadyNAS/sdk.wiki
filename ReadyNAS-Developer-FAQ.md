@@ -89,7 +89,7 @@ audit:priority = INFO
 
     * Before you can submit an app for approval, you must first register as a developer.  After you agree to the developer agreement and privacy policy terms, you can download the full SDK and get started.
 
-      After you submit your app, NETGEAR sends an email message confirming that your submission was received. NETGEAR tests your app and provides you with feedback via email about whether your app passed or failed testing. If your app failed, NETGEAR explains why. If your app passed, NETGEAR posts it to http://apps.readynas.com/pages/. The next planned build of firmware will include a link to your app, which allows customers to select your app from the storage system GUI.
+      After you submit your app, NETGEAR sends an email message confirming that your submission was received. NETGEAR tests your app and provides you with feedback via email about whether your app passed or failed testing. If your app failed, NETGEAR explains why. If your app passed, NETGEAR posts it to https://apps.readynas.com/pages/. The next planned build of firmware will include a link to your app, which allows customers to select your app from the storage system GUI.
 
 * What do I need to get started developing an application?
 
