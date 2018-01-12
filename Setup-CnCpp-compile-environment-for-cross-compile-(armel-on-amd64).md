@@ -28,8 +28,8 @@ $ schroot -c R6 sudo -- xapt -m -a armel \
 If your Makefile is standard, set `CC`, `CXX`, `STRIP`, `LIBTOOL`, `LDFLAGS`, and `PKG_CONFIG_PATH` as below. Please note that the `-p` option is used with `schroot` to preserve environment variables.
 
 ```
-$ CC=arm-linux-gnueabi-gcc-4.7 \
-  CXX=arm-linux-gnueabi-g++-4.7 \
+$ CC=arm-linux-gnueabi-gcc-4.9 \
+  CXX=arm-linux-gnueabi-g++-4.9 \
   STRIP=arm-linux-gnueabi-strip \
   LIBTOOL=/usr/arm-linux-gnueabi/bin/libtool \
   LDFLAGS=-L/usr/arm-linux-gnueabi/lib \
