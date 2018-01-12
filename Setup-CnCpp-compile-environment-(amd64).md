@@ -44,7 +44,8 @@ $ schroot -c R6 apt -- install sudo
 $ schroot -c R6 sudo -- apt update
 $ schroot -c R6 sudo -- apt install build-essential
 ```
-If you get a warning about a missing public key, you can ignore it. If you don't want to see the warning, install our public key. See section 2.2 below.
+If you get a warning about a missing public key, you can ignore it. If you don't want to see the warning, [install our public key](https://github.com/ReadyNAS/sdk/wiki/Setup-CnCpp-compile-environment-for-cross-compile-\(armel-on-amd64\)#install-key).
+
 ### Get more packages for compiling your application
 If you need more packages, you must install them. For example, you might need extra packages. (Below is needed for examples in app-sdk.)
 
