@@ -15,7 +15,7 @@
 
 **Developer FAQ:**
  * [ReadyNAS Developer FAQ](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Developer-FAQ)
- * [ReadyNAS Changelog (for Apps)](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Version-Changes-For-Apps)
+ * [ReadyNAS Changelog (Apps)](https://github.com/ReadyNAS/sdk/wiki/ReadyNAS-Version-Changes-For-Apps)
  * [List of App Used Ports](https://apps.readynas.com/cgi-bin/get-reserved-ports.rb)
 
 
