@@ -62,30 +62,9 @@ audit:priority = INFO
 * What ReadyNAS storage systems are supported?
 
 
-|x86_64:      |ARM:         |
-|-------------|-------------|
-|ReadyNAS 312 |ReadyNAS 102
-|ReadyNAS 314 |ReadyNAS 104
-|ReadyNAS 316 |ReadyNAS 202
-|ReadyNAS 422 |ReadyNAS 204
-|ReadyNAS 424 |ReadyNAS 212
-|ReadyNAS 516 |ReadyNAS 214
-|ReadyNAS 524 |ReadyNAS 2120
-|ReadyNAS 526 |
-|ReadyNAS 528X|
-|ReadyNAS 626X|
-|ReadyNAS 628X|
-|ReadyNAS 716 |
-|ReadyNAS 3130|
-|ReadyNAS 3138|
-|ReadyNAS 3220|
-|ReadyNAS 3312|
-|ReadyNAS 4220|
-|ReadyNAS 4312|
 
-
-|ARM:         |x86_64: <td colspan=2>|
-|-------------|-------------|
+|ARM:         |x86_64:      |             |
+|-------------|-------------|-------------|
 |ReadyNAS 102 |ReadyNAS 312 |ReadyNAS 716
 |ReadyNAS 104 |ReadyNAS 314 |ReadyNAS 2304
 |ReadyNAS 202 |ReadyNAS 316 |ReadyNAS 2312
