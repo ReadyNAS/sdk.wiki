@@ -84,6 +84,22 @@ audit:priority = INFO
 |ReadyNAS 4312|
 
 
+|ARM:         |x86_64: <td colspan=2>|
+|-------------|-------------|
+|ReadyNAS 102 |ReadyNAS 312 |ReadyNAS 716
+|ReadyNAS 104 |ReadyNAS 314 |ReadyNAS 2304
+|ReadyNAS 202 |ReadyNAS 316 |ReadyNAS 2312
+|ReadyNAS 204 |ReadyNAS 422 |ReadyNAS 3130
+|ReadyNAS 212 |ReadyNAS 424 |ReadyNAS 3138
+|ReadyNAS 214 |ReadyNAS 516 |ReadyNAS 3220
+|ReadyNAS 2120|ReadyNAS 524 |ReadyNAS 3312
+|             |ReadyNAS 526 |ReadyNAS 4220
+|             |ReadyNAS 528X|ReadyNAS 4312
+|             |ReadyNAS 626X
+|             |ReadyNAS 628X
+
+
+
 
 * What is the approval process?
 
