@@ -43,7 +43,7 @@ If you have an ARM-based ReadyNAS OS 6 storage system, but want to develop apps 
 
 9. In the **Storage** menu, remove the IDE controller, then add a virtual hard disk or disks to the SATA controller to emulate hard disk in the ReadyNAS disk slots.
 
-  The VM emulation on ReadyNAS OS has some restriction for disk size. The maximum size is 20GB. The maximum number of disks is 4.
+  The VM emulation on ReadyNAS OS has some restriction for disk size. The maximum size is 20GB. The maximum number of disks is 4. The minimum disk size is 5GB to provide space for the OS to install and some space for the apps directory on the data volume.
 
   ![2015-07-23 13_07_14-ReadyNAS OS VM - Settings](images/virtualbox/2015-07-23-13_07_14-ReadyNAS-OS-VM-Settings.png)
 
