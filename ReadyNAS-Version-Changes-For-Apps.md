@@ -90,7 +90,7 @@ Apps in the admin interface are sorted alphabetically and can be searched.
 
 
 
-### 6.2.3 & 6.3.3###
+### 6.2.3 & 6.3.3 ###
 Fixed issue where removing certain apps would bring the web interface offline.
 Confirmation dialog when removing apps.
 Added full ca-certificate bundle to fix apps that use HTTPS
